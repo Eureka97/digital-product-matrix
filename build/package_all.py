@@ -113,6 +113,42 @@ PRODUCTS = [
 <strong>Can I use the outputs for client work?</strong> Yes, commercial use is licensed; review every output before sending.<br/>
 <strong>Will these work in Claude / Gemini?</strong> Yes - prompts are plain structured text with no tool-specific syntax.</p>""",
     },
+    {
+        "key": "freelancer-os",
+        "name": "The Freelancer OS - Notion Client & Finance Hub",
+        "price": 79,
+        "compareAtPrice": 129,
+        "slug": "freelancer-os-notion-hub",
+        "subtitle": "6 Import-Ready Notion Databases, 8 Paste-Ready Formulas, 6 Views & 12 Operating SOPs for Solo Studios",
+        "cover": "freelancer-os-cover.png",
+        "gallery": ["freelancer-os-preview.png", "freelancer-os-cover.png"],
+        "discountCode": "LAUNCH20",
+        "descriptionHtml": """<p><strong>For freelancers and solo studios who have outgrown a spreadsheet but do not want to pay $20/month for project software.</strong> This is a complete Notion operating system for clients, projects, invoices, expenses and weekly reviews - with real sample data, working formulas and the SOPs that turn it into a habit.</p>
+<h3>What you get the second you pay</h3>
+<ul>
+  <li><strong>6 CSV databases ready for Notion import</strong> - Clients, Projects, Invoices, Expenses, Weekly Review and SOP Library, pre-filled with 40 realistic sample rows so you can verify formulas before replacing them.</li>
+  <li><strong>07_Notion_Formulas.md</strong> - 8 paste-ready Notion 2.0 formulas: Days Overdue, Invoice Health, Effective Hourly Rate, Deposit Due, Margin Proxy, Client Health Rollup, Weekly Target and Rate Floor Check.</li>
+  <li><strong>08_Views_Blueprint.md</strong> - exact filters, sorts and groupings for 6 views (Active Roster, Delivery Board, Deadline Radar, Collections Queue, Cash Received, Trend), plus the 3 Relations and 1 Rollup that turn flat tables into a connected system.</li>
+  <li><strong>09_Setup_and_SOP_Manual.pdf</strong> - 6-page setup manual: 15-minute import, wiring guide, formula reference, the 20-minute Friday money ritual, 4-step overdue escalation ladder, pricing floor and troubleshooting.</li>
+  <li><strong>10_30_Day_Implementation_Plan.md</strong> - day-by-day rollout from import to quarter-end pricing review.</li>
+  <li><strong>00_START_HERE.md + LICENSE.txt</strong> - 3-minute setup and clear commercial usage terms.</li>
+</ul>
+<h3>Why this is worth $79</h3>
+<ul>
+  <li><strong>Structured decisions, not blank databases</strong> - every view answers one question you actually ask each week; every SOP has a trigger and a checklist.</li>
+  <li><strong>Money visibility built in</strong> - know your effective hourly rate and your overdue balance before you take the next client.</li>
+  <li><strong>No subscription, no lock-in</strong> - works on the free Notion plan; all data is yours as plain CSV.</li>
+  <li><strong>Proven architecture</strong> - 4 core linked databases, 2 supporting databases, 12 event-triggered procedures.</li>
+</ul>
+<h3>Pairs with the rest of the matrix</h3>
+<p>Use <strong>The Freelancer Money Kit</strong> ($39) when you need printable invoices and Excel/Google Sheets formulas, and <strong>120 Client-Situation AI Prompts</strong> ($47) for exact wording when an invoice is overdue or a client pushes back on scope.</p>
+<h3>Format &amp; refund</h3>
+<p>Instant ZIP download. 30-day no-questions-asked refund - contact us before opening a dispute so we can make it right.</p>
+<h3>FAQ</h3>
+<p><strong>Do I need a paid Notion plan?</strong> No. Relations, rollups, formulas and six databases work on Free.<br/>
+<strong>Will CSV import preserve my columns?</strong> Yes - keep the CSV headers unchanged and set Date / Number property types after import; the manual walks through it.<br/>
+<strong>Is this legal or tax advice?</strong> No. It is an operating framework and planning aid; verify obligations with qualified professionals.</p>""",
+    },
 ]
 
 
