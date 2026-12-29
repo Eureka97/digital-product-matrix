@@ -5,3 +5,4 @@ publish/.env
 __pycache__/
 .playwright-mcp/
 publish/dist/launch-results.json
+storefront/preview.png
