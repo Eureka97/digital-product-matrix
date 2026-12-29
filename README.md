@@ -1,11 +1,12 @@
 # Digital Product Matrix
 
-Four data-driven, original English digital products + a zero-dependency build pipeline + a config-driven one-command Pocketsflow batch publisher + a static storefront.
+Four paid + one free data-driven, original English digital products + a zero-dependency build pipeline + a config-driven one-command Pocketsflow batch publisher + a static storefront + SEO guides and a ready-to-post traffic pack.
 
 ## Live products (all verified on Pocketsflow)
 
 | Product | Category | Price | Live page |
 | --- | --- | --- | --- |
+| The Freelancer Rate & Overdue Invoice Quick Kit | Free lead magnet | $0 | https://zechen.pocketsflow.com/freelance-rate-overdue-quick-kit |
 | The Freelancer OS - Notion Client & Finance Hub | Notion / Productivity | $79 | https://zechen.pocketsflow.com/freelancer-os-notion-hub |
 | The Freelancer Money Kit | Business & Money | $39 | https://zechen.pocketsflow.com/freelancer-money-kit |
 | Midnight Studio - Developer Theme & Icon Pack | Design | $29 | https://zechen.pocketsflow.com/midnight-studio-theme-pack |
@@ -13,22 +14,32 @@ Four data-driven, original English digital products + a zero-dependency build pi
 
 Plus the companion tarot product in the sister repo: https://zechen.pocketsflow.com/mystic-star-tarot-system ($29).
 
-Launch code: `LAUNCH20` (20% off, bound to all five products). Storefront: [`storefront/index.html`](storefront/index.html).
+Launch code: `LAUNCH20` (20% off, bound to all five paid products). Storefront: https://eureka97.github.io/digital-product-matrix/ (GitHub Pages from `docs/`).
 
-## Why these products
+## Traffic pack (no Etsy account required)
 
-Selected from cross-platform sales data (Gumroad 236,706 tracked listings, Etsy public shop sales, Whop Trends) rather than intuition. Full analysis in [`research/market_research_2026.md`](research/market_research_2026.md).
+Etsy does not allow new shops opened in mainland China, and its Hong Kong shop path requires a +852 number plus a consistent Hong Kong identity/address/bank chain. This repo uses a fully self-controlled traffic stack instead:
 
-| Data signal | Product built |
-| --- | --- |
-| Notion systems $79-129 reaching $559K-$1.9M on Gumroad | 6 import-ready CSV databases, 8 paste-ready formulas, 6 views, 12 SOPs |
-| Business & Money $10.1M on Gumroad; "Invoice Template Google Sheets" evergreen on Etsy | Formula-driven 7-sheet money dashboard + invoice/quote templates + playbook |
-| Dracula Pro $654K, iOS Icons $463K | Original 13-token dark palette + 4 installable theme targets + 48 hand-authored SVGs |
-| Validated $47 situation-first prompt pack: 256 sales / $11,891 in 7 months | 24 real client situations x 5 guarded prompts = 120 original prompts |
+| Asset | Path | Purpose |
+| --- | --- | --- |
+| Free lead-magnet kit | `products/free-quick-kit/` | $0 entry point with upgrade path embedded |
+| 5 long-tail SEO guides + index | `docs/guides/` | High-intent queries (invoice template, hourly rate, overdue email, Notion dashboard, dark VS Code palette), each with FAQPage/BreadcrumbList JSON-LD |
+| 10 Pinterest Pins (1000x1500) + bulk CSV | `marketing/pins/` | Original flat-vector pin templates, PNGs and a Pinterest bulk-upload CSV |
+| 30 social posts + 14-day schedule + 3 Reddit value posts | `marketing/social/` | Value-first posts mapped to exact product/guide URLs |
+
+Regenerate the traffic pack:
+
+```bash
+python build/gen_free_kit.py
+python build/gen_seo_pages.py
+python build/gen_pins.py       # then render marketing/pins/html/*.html at 1000x1500
+python build/gen_social_pack.py
+```
 
 ## Rebuild everything from scratch
 
 ```bash
+python build/gen_free_kit.py
 python build/gen_money_kit.py
 python build/gen_midnight_studio.py
 python build/gen_client_prompts.py
@@ -62,11 +73,13 @@ node publish/publish_batch.mjs --only=freelancer-os  # single product
 
 ```
 assets/        Cover + preview PNGs generated for each product
-build/         2 zero-dependency document engines + 4 product generators + packager
-products/      Deliverable source files for each product
+build/         2 zero-dependency document engines + 5 product generators + packager + traffic generators
+products/      Deliverable source files for each product (including the $0 lead magnet)
 publish/       Config-driven batch publisher, products.json, .env.example
 research/      Data-driven selection report
 storefront/    Static product catalog landing page
+docs/          GitHub Pages source (storefront + 5 long-tail SEO guides)
+marketing/     Pinterest pins (HTML/PNG/CSV) + 30-post social pack + 14-day schedule + Reddit posts
 LAUNCH_CHECKLIST.md
 ```
 
