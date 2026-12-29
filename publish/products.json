@@ -1,5 +1,21 @@
 [
   {
+    "key": "free-quick-kit",
+    "name": "The Freelance Rate & Overdue Invoice Quick Kit",
+    "price": 0,
+    "compareAtPrice": 0,
+    "slug": "freelance-rate-overdue-quick-kit",
+    "subtitle": "Free 10-Minute Rate Calculator, 4-Step Overdue Ladder & 5 Copy-and-Send Email Scripts",
+    "descriptionHtml": "<p><strong>Free. No email capture, no sign-up, no catch.</strong> Set a rate you can actually live on and get late invoices paid without awkward guesswork. Built for freelancers, consultants and solo studios.</p>\n<h3>What is inside the ZIP</h3>\n<ul>\n  <li><strong>01_Rate_and_Overdue_Calculator.xlsx</strong> - 3 tabs with 13 live formulas: sustainable hourly floor, day/project minimums and contract-safe late-fee accrual.</li>\n  <li><strong>02_Quick_Log_Google_Sheets.csv</strong> - import-ready payment tracker for Google Sheets.</li>\n  <li><strong>03_Quick_Cheat_Sheet.pdf</strong> - 4-line floor-rate formula, the 4-step overdue ladder and 6 invoice rules that get you paid faster.</li>\n  <li><strong>04_Overdue_Email_Scripts.md</strong> - 5 ready-to-send messages from courtesy reminder to final notice.</li>\n  <li><strong>05_UPGRADE_PATH.md</strong> - where to go next if you want the full operating system (code LAUNCH20 = 20% off).</li>\n  <li><strong>00_START_HERE.md + LICENSE.txt</strong> - 10-minute setup and free sharing license.</li>\n</ul>\n<h3>Why this is free</h3>\n<p>It is the entry point of a structured toolkit for independent professionals. Use it, share it, and upgrade only if the full systems save you more than they cost.</p>\n<p><em>Planning aid only - not legal, tax or financial advice.</em></p>",
+    "bundle": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\publish\\dist\\free-quick-kit.zip",
+    "cover": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\free-quick-kit-cover.png",
+    "gallery": [
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\money-kit-preview.png",
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\free-quick-kit-cover.png"
+    ],
+    "discountCode": null
+  },
+  {
     "key": "money-kit",
     "name": "The Freelancer Money Kit",
     "price": 39,
