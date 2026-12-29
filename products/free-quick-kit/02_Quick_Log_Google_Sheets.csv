@@ -1,0 +1,4 @@
+﻿CLIENT,INVOICE #,AMOUNT,DUE DATE,PAID?,DAYS LATE,NEXT ACTION
+Northstar Labs (sample),INV-2026-014,3500,2026-11-20,NO,,Friendly nudge
+Harbor Design (sample),INV-2026-015,1800,2026-12-05,NO,,Firm reminder
+Atlas Publishing (sample),INV-2026-016,4200,2026-12-22,YES,,Thank-you note
