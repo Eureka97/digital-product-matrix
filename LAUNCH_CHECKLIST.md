@@ -14,12 +14,22 @@
 - [x] End-to-end $0 self-test: checkout -> order -> receipt email -> download entitlement verified
 - [x] Refund API scope verified (`money` scope required; temporary key created, tested, and revoked)
 - [x] Conversion settings ON: testimonial request after 3 days, testimonial wall, checkout strip, social proof (threshold 3 sales)
-- [x] Static storefront catalog built (`storefront/index.html`)
+- [x] Static storefront catalog + GitHub Pages site live (`https://eureka97.github.io/digital-product-matrix/`)
+- [x] Free lead-magnet kit built and published ($0, `freelance-rate-overdue-quick-kit`) with upgrade path inside
+- [x] 5 long-tail SEO guides with FAQPage JSON-LD live under `/guides/`
+- [x] 10 Pinterest Pins (1000x1500) + `pinterest-bulk-upload.csv` ready
+- [x] 30 social posts + 14-day schedule + 3 Reddit value posts ready in `marketing/social/`
+
+## Etsy status (resolved: not viable for a new mainland-China account)
+- Etsy official: "At this time, new shops cannot open in China"; Hong Kong is a supported shop country, requiring a real +852 number plus matching HK identity/address/bank chain and Persona verification.
+- No +86 phone channel exists for a Hong Kong shop, and virtual numbers / bought accounts violate seller policy (account termination + frozen funds).
+- Decision: skip Etsy; run the self-controlled traffic pack below instead.
 
 ## Growth actions (the part that actually drives revenue)
-- [ ] Cross-list the highest-demand SKUs on Etsy for search traffic; use Pocketsflow direct links for repeat purchases and CNY payout
+- [ ] Upload `marketing/pins/` via `pinterest-bulk-upload.csv` to 3-5 boards (Freelance Tips, Small Business Tools, Notion Templates, Developer Aesthetics)
+- [ ] Execute `marketing/social/14_day_schedule.csv` (30 value-first posts mapped to exact product/guide URLs)
+- [ ] Submit the 5 `/guides/` pages to Google Search Console and Bing Webmaster Tools; build 3-5 contextual backlinks (Reddit answers, Indie Hackers, newsletter mentions)
 - [ ] Add product entry points on Mystic Star Tarot site and other owned properties
-- [ ] Publish situation-led posts (e.g. "client 30 days overdue", "quote too expensive", "freelance effective rate") linking to the matching product, not a generic storefront
 - [ ] Collect first 3 sales to unlock social proof, then request testimonials via the automated 3-day email
 - [ ] Track source -> conversion for 14 days, double down on the channel that converts
 - [ ] Once a real paid order exists, test one refund with a short-lived `money`-scope API key and revoke it afterwards
