@@ -20,6 +20,7 @@ const ROOT = path.dirname(__dirname);
 const DIST = path.join(ROOT, "publish", "dist");
 const BASE = "https://api.pocketsflow.com";
 const DRY = process.argv.includes("--dry-run");
+const ONLY = (process.argv.find(a => a.startsWith("--only=")) || "").split("=")[1] || "";
 
 function loadEnv() {
   if (process.env.POCKETSFLOW_API_KEY) return process.env.POCKETSFLOW_API_KEY;
@@ -142,7 +143,9 @@ async function publishOne(key, cfg, existing, refundPolicyId) {
 }
 
 async function main() {
-  const cfgs = JSON.parse(fs.readFileSync(path.join(ROOT, "publish", "products.json"), "utf8"));
+  const all = JSON.parse(fs.readFileSync(path.join(ROOT, "publish", "products.json"), "utf8"));
+  const cfgs = ONLY ? all.filter(c => c.key === ONLY) : all;
+  if (!cfgs.length) throw new Error(`No product matches --only=${ONLY}`);
   console.log(`=== Batch Publisher: ${cfgs.length} products ===`);
   if (DRY) {
     for (const c of cfgs) {
@@ -167,19 +170,27 @@ async function main() {
     results.push(await publishOne(key, cfg, Array.isArray(existing) ? existing : [], refundPolicyId));
   }
 
-  // Shared launch discount bound to all products
-  const pids = results.map(r => r.productId);
+  // Shared launch discount bound to all matrix products
+  const knownSlugs = new Set(all.map(c => c.slug));
+  const allPids = Array.from(new Set([
+    ...results.map(r => r.productId),
+    ...(Array.isArray(existing) ? existing.filter(x => knownSlugs.has(x.slug)).map(x => x._id) : []),
+  ]));
   try {
     const discounts = await api("GET", "/discounts", key);
-    const has = Array.isArray(discounts) && discounts.some(d => d.code === "LAUNCH20");
+    const has = Array.isArray(discounts) && discounts.find(d => d.code === "LAUNCH20");
     if (!has) {
       await api("POST", "/discounts", key, {
         name: "Launch Week 20%", code: "LAUNCH20", value: 20,
-        valueType: "percentage", mainProductIds: pids, active: true,
+        valueType: "percentage", mainProductIds: allPids, active: true,
       });
-      console.log("\nDiscount created: LAUNCH20 -> " + pids.join(", "));
+      console.log("\nDiscount created: LAUNCH20 -> " + allPids.join(", "));
     } else {
-      console.log("\nDiscount LAUNCH20 already exists");
+      await api("POST", `/discounts/${has._id}`, key, {
+        name: has.name, code: "LAUNCH20", value: 20,
+        valueType: "percentage", mainProductIds: allPids, active: true,
+      });
+      console.log("\nDiscount LAUNCH20 synced to " + allPids.length + " products");
     }
   } catch (e) { console.warn("Discount skipped:", e.message); }
 
