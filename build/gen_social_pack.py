@@ -80,20 +80,44 @@ def main():
     with open(os.path.join(OUT, "30_posts.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    # 2. 14-day schedule
-    platforms = ["X", "Threads", "LinkedIn", "X", "Threads", "X", "LinkedIn"]
-    times = ["09:30", "12:15", "08:45", "17:30", "20:00", "09:00", "10:15"]
-    with open(os.path.join(OUT, "14_day_schedule.csv"), "w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["Day", "Platform", "Time (UTC+8)", "Post #", "Theme", "Primary Link", "Action"])
-        for d in range(1, 15):
-            p = POSTS[(d - 1) % len(POSTS)]
-            plat = platforms[(d - 1) % len(platforms)]
-            t = times[(d - 1) % len(times)]
-            action = "Post value; put link in first reply" if plat == "X" else "Post with link in caption"
-            if d in (3, 7, 10, 14):
-                action += " + reply to every comment within 2h"
-            w.writerow(["Day %02d" % d, plat, t, "%02d" % ((d - 1) % len(POSTS) + 1), p[1], p[3], action])
+    # 2. 30-day schedule (one post per day, platform taken from each post itself)
+    import datetime
+
+    start = datetime.date(2026, 12, 29)
+    slot = {"X": ["09:30", "17:30"], "Threads": ["12:15", "20:00"], "LinkedIn": ["08:45", "10:15"]}
+    seen = {"X": 0, "Threads": 0, "LinkedIn": 0}
+    schedule_rows = []
+    for idx, p in enumerate(POSTS, 1):
+        plat = p[0]
+        k = seen[plat]
+        seen[plat] += 1
+        t = slot[plat][k % len(slot[plat])]
+        action = "Post value; put link in first reply" if plat == "X" else "Post with link in caption"
+        if plat == "LinkedIn":
+            action += " + reply to every comment within 2h"
+        schedule_rows.append([
+            "Day %02d" % idx,
+            (start + datetime.timedelta(days=idx - 1)).isoformat(),
+            plat, t, "%02d" % idx, p[1], p[3], action,
+        ])
+    header = ["Day", "Date", "Platform", "Time (UTC+8)", "Post #", "Theme", "Primary Link", "Action"]
+    for name, rows in [("30_day_schedule.csv", schedule_rows), ("14_day_schedule.csv", schedule_rows[:14])]:
+        with open(os.path.join(OUT, name), "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.writer(f)
+            w.writerow(header)
+            w.writerows(rows)
+
+    # Machine-readable schedule for the daily publishing automation
+    import json
+    with open(os.path.join(OUT, "schedule.json"), "w", encoding="utf-8") as f:
+        json.dump([
+            {
+                "day": r[0], "date": r[1], "platform": r[2], "time": r[3],
+                "postNo": int(r[4]), "theme": r[5], "body": p[2],
+                "link": p[3], "linkLabel": p[4], "action": r[7],
+            }
+            for r, p in zip(schedule_rows, POSTS)
+        ], f, ensure_ascii=False, indent=2)
 
     # 3. Long-form Reddit value posts (no direct product pitch in body)
     reddit = """# 3 Long-Form Reddit Value Posts
@@ -197,7 +221,7 @@ If anyone wants the CSV structure I use, say the word and I will write it up.
     with open(os.path.join(OUT, "reddit_value_posts.md"), "w", encoding="utf-8") as f:
         f.write(reddit)
 
-    print("SOCIAL PACK READY:", len(POSTS), "posts + 14-day schedule + 3 Reddit posts")
+    print("SOCIAL PACK READY:", len(POSTS), "posts + 30-day schedule + 3 Reddit posts")
 
 
 if __name__ == "__main__":
