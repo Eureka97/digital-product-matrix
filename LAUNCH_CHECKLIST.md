@@ -29,7 +29,7 @@
 - [ ] Upload `marketing/pins/` via `pinterest-bulk-upload.csv` to 3-5 boards (Freelance Tips, Small Business Tools, Notion Templates, Developer Aesthetics)
 - [x] 30-day schedule built (`marketing/social/30_day_schedule.csv` + `schedule.json`, 2026-12-29 → 2027-01-27, 30 posts mapped to exact product/guide URLs)
 - [x] Day 01 published on X (@alifun17) with link in first reply; daily 20:30 automation enabled for the remaining 29 posts (tracked in `marketing/social/published_log.json`)
-- [ ] Log in to LinkedIn in the browser before Day 03 (2026-12-31) so the 6 LinkedIn posts are not skipped
+- [x] Log in to LinkedIn before Day 03 (2026-12-31) — verified: account 陈棘, "Start a post" composer open with "Post to Anyone" visibility
 - [x] Switch X @alifun17 from protected to public (verified: anonymous non-logged-in browser can read the post)
 - [ ] Submit the 5 `/guides/` pages to Google Search Console and Bing Webmaster Tools; build 3-5 contextual backlinks (Reddit answers, Indie Hackers, newsletter mentions)
 - [ ] Add product entry points on Mystic Star Tarot site and other owned properties
