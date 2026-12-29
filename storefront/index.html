@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moonlit Reflection — Digital Product Studio</title>
+<meta name="description" content="Original, structured digital products for freelancers, consultants and developers. Instant download, 30-day refund.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E1220'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23D4AE56'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0E1220; --panel:#151B2E; --panel2:#1B233A; --line:#2A334E;
+  --cream:#F1EBDD; --muted:#94A0BC; --gold:#D4AE56; --cyan:#6FE3E0;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--cream);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);padding:22px 0;position:sticky;top:0;background:rgba(14,18,32,.92);backdrop-filter:blur(10px);z-index:10}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.02em}
+.mark{width:30px;height:30px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:15px}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:400;letter-spacing:.08em;text-transform:uppercase}
+.pill{border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:6px 14px;font-size:12px;font-weight:600;letter-spacing:.04em}
+.hero{padding:68px 0 44px;text-align:center}
+.kicker{color:var(--gold);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:16px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.14;letter-spacing:-.02em;font-weight:700;max-width:760px;margin:0 auto 18px}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{color:var(--muted);max-width:640px;margin:0 auto 26px;font-size:16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 42px}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:999px;font-size:13px;cursor:pointer;transition:.18s}
+.tab:hover{border-color:var(--gold);color:var(--cream)}
+.tab.on{background:var(--gold);border-color:var(--gold);color:var(--bg);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px;padding-bottom:60px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.cover{aspect-ratio:1/1;background:var(--panel2);overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin-bottom:8px}
+.card h2{font-size:18px;line-height:1.3;margin-bottom:8px;letter-spacing:-.01em}
+.card p{color:var(--muted);font-size:13.5px;margin-bottom:18px;flex:1}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.price{font-size:22px;font-weight:700;color:var(--cream)}
+.price s{font-size:13px;color:var(--muted);font-weight:400;margin-left:6px}
+.cta{background:var(--gold);color:var(--bg);padding:9px 16px;border-radius:8px;font-size:13px;font-weight:700;transition:.18s}
+.cta:hover{background:#E8C678}
+.notice{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;margin-bottom:56px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+.notice h3{font-size:16px;margin-bottom:4px}
+.notice p{color:var(--muted);font-size:13px}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);border:1px dashed var(--gold);color:var(--gold);padding:10px 18px;border-radius:8px;letter-spacing:.1em;font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:12.5px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+  <a class="brand" href="#top"><span class="mark">✦</span><span>Moonlit Reflection<small>Digital Product Studio</small></span></a>
+  <span class="pill">LAUNCH20 · 20% OFF</span>
+</div></header>
+
+<main class="wrap" id="top">
+  <section class="hero">
+    <div class="kicker">Structured tools for independent work</div>
+    <h1>Systems that make solo work <em>calmer</em> and more profitable.</h1>
+    <p class="lead">Original templates, operating systems and creative packs. Built around real situations, instant download, 30-day no-questions-asked refund.</p>
+    <div class="bar" id="tabs">
+      <button class="tab on" data-cat="all">All products</button>
+      <button class="tab" data-cat="business">Business &amp; Finance</button>
+      <button class="tab" data-cat="productivity">Productivity</button>
+      <button class="tab" data-cat="design">Design &amp; Dev</button>
+      <button class="tab" data-cat="spiritual">Tarot &amp; Journaling</button>
+    </div>
+  </section>
+
+  <section class="grid" id="grid">
+    <article class="card" data-cat="business">
+      <div class="cover"><img src="https://cdn.pocketsflow.com/1798539452187_d2b5ca33_02b074de72fb555d.png" alt="The Freelancer OS"></div>
+      <div class="body"><div class="tag">Notion Operating System</div>
+        <h2>The Freelancer OS</h2>
+        <p>6 import-ready Notion databases, 8 paste-ready formulas, 6 views and 12 operating SOPs for clients, projects and cash flow.</p>
+        <div class="foot"><span class="price">$79 <s>$129</s></span><a class="cta" href="https://zechen.pocketsflow.com/freelancer-os-notion-hub">Get it →</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="business">
+      <div class="cover"><img src="https://cdn.pocketsflow.com/1798538372918_d2b5ca33_707fd83e02a3f568.png" alt="The Freelancer Money Kit"></div>
+      <div class="body"><div class="tag">Excel / Google Sheets</div>
+        <h2>The Freelancer Money Kit</h2>
+        <p>7-tab formula-driven money dashboard, invoice &amp; quote templates, tax-reserve calculator, 12-chapter playbook and 12 email scripts.</p>
+        <div class="foot"><span class="price">$39 <s>$59</s></span><a class="cta" href="https://zechen.pocketsflow.com/freelancer-money-kit">Get it →</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="productivity">
+      <div class="cover"><img src="https://cdn.pocketsflow.com/1798538435685_d2b5ca33_99b5e271892fea24.png" alt="120 Client-Situation AI Prompts"></div>
+      <div class="body"><div class="tag">AI Prompt Library</div>
+        <h2>120 Client-Situation AI Prompts</h2>
+        <p>24 real freelance moments × 5 guarded prompts, sorted by the situation you are in - not by AI tool. PDF, Markdown and Notion CSV.</p>
+        <div class="foot"><span class="price">$47 <s>$79</s></span><a class="cta" href="https://zechen.pocketsflow.com/120-client-situation-ai-prompts">Get it →</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="design">
+      <div class="cover"><img src="https://cdn.pocketsflow.com/1798538395230_d2b5ca33_24a7f78866fc3c7d.png" alt="Midnight Studio"></div>
+      <div class="body"><div class="tag">Theme &amp; Icon Pack</div>
+        <h2>Midnight Studio</h2>
+        <p>Original 13-token dark palette with measured WCAG contrast, VS Code / Terminal / CSS / Obsidian themes and 48 hand-drawn SVG icons.</p>
+        <div class="foot"><span class="price">$29 <s>$49</s></span><a class="cta" href="https://zechen.pocketsflow.com/midnight-studio-theme-pack">Get it →</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="spiritual">
+      <div class="cover"><img src="https://cdn.pocketsflow.com/1798535969248_d2b5ca33_bcdc4d134d45cea0.png" alt="The Mystic Star Tarot System"></div>
+      <div class="body"><div class="tag">Tarot Reference &amp; Journal</div>
+        <h2>The Mystic Star Tarot System</h2>
+        <p>78-card upright &amp; reversed quick reference, 12 spread layouts, 30-day daily draw journal, Notion CSV library and 30 AI reading prompts.</p>
+        <div class="foot"><span class="price">$29 <s>$49</s></span><a class="cta" href="https://zechen.pocketsflow.com/mystic-star-tarot-system">Get it →</a></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="notice">
+    <div><h3>Launch week discount</h3><p>Apply at checkout for 20% off any product. Instant download · 30-day refund.</p></div>
+    <button class="code" id="copy" title="Click to copy">LAUNCH20</button>
+  </section>
+</main>
+
+<footer class="wrap"><span>© 2026 Moonlit Reflection · Original digital products</span><span>Payments processed by Pocketsflow · Support via your receipt email</span></footer>
+
+<script>
+const tabs=document.querySelectorAll('.tab'),cards=document.querySelectorAll('.card');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.classList.remove('on')); t.classList.add('on');
+  const c=t.dataset.cat.trim();
+  cards.forEach(card=>card.classList.toggle('hide',c!=='all'&&card.dataset.cat!==c));
+}));
+document.getElementById('copy').addEventListener('click',function(){
+  navigator.clipboard?.writeText('LAUNCH20');
+  const old=this.textContent; this.textContent='COPIED ✓';
+  setTimeout(()=>this.textContent=old,1400);
+});
+</script>
+</body>
+</html>
