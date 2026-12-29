@@ -27,7 +27,10 @@
 
 ## Growth actions (the part that actually drives revenue)
 - [ ] Upload `marketing/pins/` via `pinterest-bulk-upload.csv` to 3-5 boards (Freelance Tips, Small Business Tools, Notion Templates, Developer Aesthetics)
-- [ ] Execute `marketing/social/14_day_schedule.csv` (30 value-first posts mapped to exact product/guide URLs)
+- [x] 30-day schedule built (`marketing/social/30_day_schedule.csv` + `schedule.json`, 2026-12-29 → 2027-01-27, 30 posts mapped to exact product/guide URLs)
+- [x] Day 01 published on X (@alifun17) with link in first reply; daily 20:30 automation enabled for the remaining 29 posts (tracked in `marketing/social/published_log.json`)
+- [ ] Log in to LinkedIn in the browser before Day 03 (2026-12-31) so the 6 LinkedIn posts are not skipped
+- [ ] Switch X @alifun17 from protected to public if you want the posts to reach non-followers
 - [ ] Submit the 5 `/guides/` pages to Google Search Console and Bing Webmaster Tools; build 3-5 contextual backlinks (Reddit answers, Indie Hackers, newsletter mentions)
 - [ ] Add product entry points on Mystic Star Tarot site and other owned properties
 - [ ] Collect first 3 sales to unlock social proof, then request testimonials via the automated 3-day email
