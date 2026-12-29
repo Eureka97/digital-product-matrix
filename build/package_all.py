@@ -11,6 +11,30 @@ os.makedirs(DIST, exist_ok=True)
 
 PRODUCTS = [
     {
+        "key": "free-quick-kit",
+        "name": "The Freelance Rate & Overdue Invoice Quick Kit",
+        "price": 0,
+        "compareAtPrice": 0,
+        "slug": "freelance-rate-overdue-quick-kit",
+        "subtitle": "Free 10-Minute Rate Calculator, 4-Step Overdue Ladder & 5 Copy-and-Send Email Scripts",
+        "cover": "free-quick-kit-cover.png",
+        "gallery": ["money-kit-preview.png", "free-quick-kit-cover.png"],
+        "discountCode": None,
+        "descriptionHtml": """<p><strong>Free. No email capture, no sign-up, no catch.</strong> Set a rate you can actually live on and get late invoices paid without awkward guesswork. Built for freelancers, consultants and solo studios.</p>
+<h3>What is inside the ZIP</h3>
+<ul>
+  <li><strong>01_Rate_and_Overdue_Calculator.xlsx</strong> - 3 tabs with 13 live formulas: sustainable hourly floor, day/project minimums and contract-safe late-fee accrual.</li>
+  <li><strong>02_Quick_Log_Google_Sheets.csv</strong> - import-ready payment tracker for Google Sheets.</li>
+  <li><strong>03_Quick_Cheat_Sheet.pdf</strong> - 4-line floor-rate formula, the 4-step overdue ladder and 6 invoice rules that get you paid faster.</li>
+  <li><strong>04_Overdue_Email_Scripts.md</strong> - 5 ready-to-send messages from courtesy reminder to final notice.</li>
+  <li><strong>05_UPGRADE_PATH.md</strong> - where to go next if you want the full operating system (code LAUNCH20 = 20% off).</li>
+  <li><strong>00_START_HERE.md + LICENSE.txt</strong> - 10-minute setup and free sharing license.</li>
+</ul>
+<h3>Why this is free</h3>
+<p>It is the entry point of a structured toolkit for independent professionals. Use it, share it, and upgrade only if the full systems save you more than they cost.</p>
+<p><em>Planning aid only - not legal, tax or financial advice.</em></p>""",
+    },
+    {
         "key": "money-kit",
         "name": "The Freelancer Money Kit",
         "price": 39,
