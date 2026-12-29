@@ -1,0 +1,7 @@
+.env
+publish/.env
+*.log
+.DS_Store
+__pycache__/
+.playwright-mcp/
+publish/dist/launch-results.json

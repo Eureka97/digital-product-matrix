@@ -1,0 +1,37 @@
+:root {
+  /* Midnight Studio - original dark color system */
+  --ms-bg: #0E1220;
+  --ms-surface: #161C2E;
+  --ms-elevated: #1E2640;
+  --ms-border: #2E3854;
+  --ms-text: #E8ECF7;
+  --ms-muted: #93A0BE;
+  --ms-subtle: #68779A;
+  --ms-cyan: #5BE3D6;
+  --ms-violet: #A78BFA;
+  --ms-amber: #F4B860;
+  --ms-coral: #F28482;
+  --ms-mint: #7BD88F;
+  --ms-blue: #6FA8FF;
+  --ms-radius: 10px;
+  --ms-font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+body { background: var(--ms-bg); color: var(--ms-text); }
+a { color: var(--ms-cyan); }
+code, pre { background: var(--ms-surface); border: 1px solid var(--ms-border); border-radius: var(--ms-radius); font-family: var(--ms-font-mono); }
+.ms-card { background: var(--ms-surface); border: 1px solid var(--ms-border); border-radius: var(--ms-radius); padding: 16px; }
+.ms-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: var(--ms-elevated); color: var(--ms-violet); }
+.ms-input { background: var(--ms-elevated); color: var(--ms-text); border: 1px solid var(--ms-border); border-radius: 8px; padding: 8px 12px; }
+.ms-input:focus { outline: 2px solid var(--ms-violet); outline-offset: 1px; }
+
+/* Syntax tokens for Prism / highlight.js style markup */
+.tok-comment { color: var(--ms-subtle); font-style: italic; }
+.tok-keyword { color: var(--ms-violet); }
+.tok-string  { color: var(--ms-cyan); }
+.tok-number  { color: var(--ms-amber); }
+.tok-function{ color: var(--ms-amber); }
+.tok-type    { color: var(--ms-violet); font-weight: 600; }
+.tok-variable{ color: var(--ms-blue); }
+.tok-attr    { color: var(--ms-mint); }
+.tok-error   { color: var(--ms-coral); }

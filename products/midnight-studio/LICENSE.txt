@@ -1,0 +1,13 @@
+LICENSE - Midnight Studio Theme & Icon Pack
+
+Copyright (c) 2026 Moonlit Reflection. All rights reserved.
+
+GRANTED: Use these themes, color tokens and SVG icons in unlimited personal
+and commercial projects, including client websites, applications, slides and
+documentation, without attribution.
+
+NOT GRANTED: Reselling, redistributing or bundling the theme files or icon
+SVGs as a competing asset pack, icon font, or template product, in whole or
+in substantial part, without written permission.
+
+All palette values and SVG paths are original works created for this pack.

@@ -1,0 +1,17 @@
+/* Midnight Studio snippet for Obsidian (Appearance -> CSS snippets) */
+.theme-dark {
+  --background-primary: #0E1220;
+  --background-primary-alt: #161C2E;
+  --background-secondary: #161C2E;
+  --background-modifier-border: #2E3854;
+  --text-normal: #E8ECF7;
+  --text-muted: #93A0BE;
+  --text-faint: #68779A;
+  --text-accent: #5BE3D6;
+  --text-accent-hover: #7BD88F;
+  --interactive-accent: #A78BFA;
+  --interactive-accent-hover: #6FA8FF;
+  --text-on-accent: #0E1220;
+  --background-modifier-error: #F28482;
+  --text-error: #F28482;
+}

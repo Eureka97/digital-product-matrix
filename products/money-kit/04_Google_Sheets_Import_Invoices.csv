@@ -1,0 +1,2 @@
+Invoice #,Client,Issued,Due Date,Amount,Received,Balance,Days Overdue,Status,Notes
+INV-1001,Example Client,2026-11-02,2026-11-16,2850,2850,=E2-F2,"=IF(G2<=0,0,MAX(0,TODAY()-DATEVALUE(D2)))","=IF(G2<=0,""PAID"",IF(H2>0,""OVERDUE"",""OPEN""))",Replace with your own rows

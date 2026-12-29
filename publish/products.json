@@ -1,0 +1,50 @@
+[
+  {
+    "key": "money-kit",
+    "name": "The Freelancer Money Kit",
+    "price": 39,
+    "compareAtPrice": 59,
+    "slug": "freelancer-money-kit",
+    "subtitle": "Formula-Driven Invoicing, Quote, Tax-Reserve & Cash Flow System for Excel and Google Sheets",
+    "descriptionHtml": "<p><strong>For freelancers, consultants and solo studios who are tired of guessing whether they can pay themselves this month.</strong> One download gives you a 7-tab formula-driven money dashboard, printable invoice and quote templates, a tax-reserve calculator, a 12-chapter operating playbook and 12 ready-to-send client email scripts.</p>\n<h3>What you get the second you pay</h3>\n<ul>\n  <li><strong>01_Master_Dashboard.xlsx</strong> - 7 linked tabs (Dashboard, Settings, Clients, Quotes, Invoices, Expenses, Tax Reserve) with 23 live formulas: outstanding, overdue, days late, quote conversion and net operating cash.</li>\n  <li><strong>02_Invoice_Template.xlsx</strong> - clean, sendable invoice with automatic subtotal, tax and total.</li>\n  <li><strong>03_Quote_Template.xlsx</strong> - project quote with 50% deposit and balance formulas.</li>\n  <li><strong>04_Google_Sheets_Import_*.csv</strong> - clean CSV headers for 5-minute Google Sheets setup.</li>\n  <li><strong>05_Money_Playbook.pdf</strong> - pricing floor formula, invoice terms, 4-step overdue escalation ladder, tax-reserve discipline and weekly money ritual.</li>\n  <li><strong>06_Client_Email_Scripts.md</strong> - 12 copy-and-send scripts from quote follow-up to final notice.</li>\n  <li><strong>00_START_HERE.md + LICENSE.txt</strong> - fast setup and clear commercial usage terms.</li>\n</ul>\n<h3>Why this kit is different</h3>\n<ul>\n  <li><strong>Built around real situations</strong> - the overdue ladder and email scripts match the exact day a payment slips.</li>\n  <li><strong>Real formulas, not static tables</strong> - enter an invoice once and the dashboard recalculates automatically.</li>\n  <li><strong>Works in Excel, Google Sheets and LibreOffice</strong> - no add-ins, no subscriptions, no macros.</li>\n  <li><strong>Use for your own clients</strong> - personal and client-work usage included (resale of the template itself is not).</li>\n</ul>\n<h3>Format &amp; refund</h3>\n<p>Instant ZIP download. 30-day no-questions-asked refund - contact us before opening a dispute so we can make it right.</p>\n<h3>FAQ</h3>\n<p><strong>Do I need accounting software?</strong> No. This is a lightweight operating layer; export your ledger for your accountant any time.<br/>\n<strong>Does it calculate my taxes?</strong> It reserves a configurable percentage of income as a planning aid, not tax advice. Set your rate with a qualified accountant.<br/>\n<strong>Is it Google Sheets ready?</strong> Yes - upload the XLSX files or start from the included CSVs.</p>",
+    "bundle": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\publish\\dist\\money-kit.zip",
+    "cover": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\money-kit-cover.png",
+    "gallery": [
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\money-kit-preview.png",
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\money-kit-cover.png"
+    ],
+    "discountCode": "LAUNCH20"
+  },
+  {
+    "key": "midnight-studio",
+    "name": "Midnight Studio - Developer Theme & Icon Pack",
+    "price": 29,
+    "compareAtPrice": 49,
+    "slug": "midnight-studio-theme-pack",
+    "subtitle": "Original Dark Color System, VS Code / Terminal / Obsidian Themes & 48 Hand-Drawn SVG Icons",
+    "descriptionHtml": "<p><strong>For developers and makers who want a calm, cohesive dark workspace without installing someone else's signature color scheme.</strong> One download gives you an original 13-token palette with measured WCAG contrast ratios, four ready-to-install theme targets and 48 hand-authored geometric SVG icons.</p>\n<h3>What you get the second you pay</h3>\n<ul>\n  <li><strong>themes/midnight-studio-vscode.json</strong> - complete VS Code workbench palette plus 16 syntax token rules, installable as a local extension in 60 seconds.</li>\n  <li><strong>themes/midnight-studio-windows-terminal.json</strong> - 16-color ANSI scheme ready to paste into Windows Terminal settings.json.</li>\n  <li><strong>themes/midnight-studio.css</strong> - CSS custom properties, component classes and syntax token styles for any web project.</li>\n  <li><strong>themes/midnight-studio-obsidian.css</strong> - Obsidian dark-mode CSS snippet.</li>\n  <li><strong>icons/ (48 SVG files + icon-sheet.html)</strong> - 24x24 geometric line icons with 1.6px strokes and currentColor; open the HTML sheet to preview all of them at once.</li>\n  <li><strong>01_Color_Specification.pdf</strong> - every HEX value, role, measured contrast ratio on the primary canvas and install steps.</li>\n  <li><strong>00_START_HERE.md + LICENSE.txt</strong> - clear setup and commercial usage license.</li>\n</ul>\n<h3>Design details</h3>\n<ul>\n  <li><strong>Original palette</strong> - deep indigo canvas with softened cyan, violet, amber, mint and coral accents; no neon eye-strain.</li>\n  <li><strong>Measured legibility</strong> - WCAG 2.1 contrast ratios documented for all 13 roles against the #0E1220 canvas.</li>\n  <li><strong>Zero third-party assets</strong> - every color value and SVG path is hand-authored for this pack; no icon fonts or borrowed themes.</li>\n  <li><strong>Commercial license included</strong> - use in unlimited personal and client projects without attribution.</li>\n</ul>\n<h3>Format &amp; refund</h3>\n<p>Instant ZIP download. 30-day no-questions-asked refund - contact us before opening a dispute so we can make it right.</p>\n<h3>FAQ</h3>\n<p><strong>Does it work on macOS / Linux?</strong> Yes for VS Code, web CSS and the SVG icons; the Windows Terminal scheme is Windows-specific.<br/>\n<strong>Are the icons pure SVG?</strong> Yes - scale cleanly, inherit currentColor when inlined, no font dependency.<br/>\n<strong>Can I use this in client work?</strong> Yes, commercial use in client websites and apps is included; reselling the asset pack itself is not.</p>",
+    "bundle": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\publish\\dist\\midnight-studio.zip",
+    "cover": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\midnight-studio-cover.png",
+    "gallery": [
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\midnight-studio-preview.png",
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\midnight-studio-cover.png"
+    ],
+    "discountCode": "LAUNCH20"
+  },
+  {
+    "key": "client-prompts",
+    "name": "120 Client-Situation AI Prompts",
+    "price": 47,
+    "compareAtPrice": 79,
+    "slug": "120-client-situation-ai-prompts",
+    "subtitle": "24 Real Freelance Situations x 5 Guarded Prompts - Sorted by the Moment You Are In, Not by AI Tool",
+    "descriptionHtml": "<p><strong>For freelancers, consultants and solo studios who already have ChatGPT or Claude open and still don't know what to type when a client goes quiet, an invoice is 30 days late, or someone asks for 'one more quick change'.</strong> This is a situation-first prompt library: 24 real client moments, 5 carefully structured prompts for each, 120 in total.</p>\n<h3>What you get the second you pay</h3>\n<ul>\n  <li><strong>03_120_Prompts_Handbook.pdf</strong> - 40-page printable / tablet-friendly handbook with a full situation index and all 120 copy-ready prompts.</li>\n  <li><strong>01_120_Prompts_Full.md</strong> - plain-text version for fast copy-paste in any editor.</li>\n  <li><strong>02_Notion_Prompt_Library.csv</strong> - one row per prompt with ID, situation, use-when, status and notes; imports straight into Notion or Airtable.</li>\n  <li><strong>04_Quick_Index.txt</strong> - one-screen lookup from situation to prompt ID range.</li>\n  <li><strong>00_START_HERE.md + LICENSE.txt</strong> - 2-minute start and commercial usage terms.</li>\n</ul>\n<h3>Why situation-first beats another generic prompt dump</h3>\n<ul>\n  <li><strong>Organized the way you actually work</strong> - 'Invoice is 7, 30 or 60 days overdue', 'Client says too expensive', 'Scope keeps expanding' - not 'Email / Writing / Analysis'.</li>\n  <li><strong>Every prompt carries its own context variables, output format, tone and guardrails</strong> against invented numbers, fake testimonials and legal or tax claims.</li>\n  <li><strong>Priced by the problem</strong> - recovering one late invoice or saving one awkward rate conversation pays for the pack many times over.</li>\n  <li><strong>Tool-agnostic</strong> - works with ChatGPT, Claude, Gemini or any capable assistant; no paid plugin required.</li>\n</ul>\n<h3>Format &amp; refund</h3>\n<p>Instant ZIP download. 30-day no-questions-asked refund - contact us before opening a dispute so we can make it right.</p>\n<h3>FAQ</h3>\n<p><strong>Are these legal or tax templates?</strong> No. Prompts include explicit guardrails and are writing aids, not professional advice.<br/>\n<strong>Can I use the outputs for client work?</strong> Yes, commercial use is licensed; review every output before sending.<br/>\n<strong>Will these work in Claude / Gemini?</strong> Yes - prompts are plain structured text with no tool-specific syntax.</p>",
+    "bundle": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\publish\\dist\\client-prompts.zip",
+    "cover": "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\client-prompts-cover.png",
+    "gallery": [
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\client-prompts-preview.png",
+      "D:\\WB工作空间\\2026-12-29-17-00-33\\digital-product-matrix\\assets\\client-prompts-cover.png"
+    ],
+    "discountCode": "LAUNCH20"
+  }
+]

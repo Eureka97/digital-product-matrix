@@ -1,0 +1,13 @@
+LICENSE - 120 Client-Situation AI Prompts
+
+Copyright (c) 2026 Moonlit Reflection. All rights reserved.
+
+GRANTED: Use these prompts in your own work and in work you deliver to your
+clients, including commercial client projects, without attribution.
+
+NOT GRANTED: Reselling, redistributing, repackaging or publishing the prompt
+text as a competing prompt product, course bonus library or free resource pack,
+in whole or in substantial part, without written permission.
+
+Prompts are writing tools, not legal, tax or financial advice. Review all
+outputs before relying on them or sending them to a third party.
